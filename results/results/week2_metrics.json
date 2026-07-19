@@ -1,0 +1,17 @@
+{
+  "model": "CLIP ViT-B/32 + 3-layer MLP",
+  "clip_dim": 512,
+  "task": "MAMI Sub-task A \u2014 binary misogyny",
+  "split": "val (1,000 stratified)",
+  "auroc": 0.9137,
+  "macro_f1": 0.8268,
+  "accuracy": 0.827,
+  "epochs": 20,
+  "lr": 0.0003,
+  "text_auroc_w1": 0.8847,
+  "embeddings": {
+    "train": "/content/drive/MyDrive/mami_2022/cache/clip_train_embeddings.npy",
+    "val": "/content/drive/MyDrive/mami_2022/cache/clip_val_embeddings.npy",
+    "test": "/content/drive/MyDrive/mami_2022/cache/clip_test_embeddings.npy"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "n_qualitative_examples": 18,
+  "categories_covered": [
+    "both_wrong",
+    "image_only_correct",
+    "text_only_correct",
+    "both_correct"
+  ],
+  "gradcam_target_layer": "visual.transformer.resblocks[-1].ln_1",
+  "shap_masker": "text, split on non-word characters",
+  "note": "See week4_figures/ for all SHAP + Grad-CAM visualizations, and gradcam_caption_check (Cell 10) for the manual caption-text clustering verdict once scored."
+}

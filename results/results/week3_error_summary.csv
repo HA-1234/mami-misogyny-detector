@@ -1,0 +1,5 @@
+Category,N,Fusion correct,Fusion recovery rate
+Both wrong,83,43,0.518
+Image-only correct,390,353,0.905
+Text-only correct,90,49,0.544
+Both correct,437,388,0.888

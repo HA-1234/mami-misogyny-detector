@@ -1,0 +1,7 @@
+{
+  "auroc": 0.9086,
+  "macro_f1": 0.833,
+  "accuracy": 0.833,
+  "text_auroc_w1": 0.8847,
+  "image_auroc_w2": 0.9137
+}

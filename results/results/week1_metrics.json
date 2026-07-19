@@ -1,0 +1,12 @@
+{
+  "model": "RoBERTa-base text-only",
+  "task": "MAMI Sub-task A (binary misogyny)",
+  "split": "val (last 1000 of training)",
+  "auroc": 0.883,
+  "macro_f1": 0.801,
+  "accuracy": 0.801,
+  "epochs": 5,
+  "lr": 1e-05,
+  "batch_size": 32,
+  "notes": "No weighted loss (MAMI is balanced). Lowercase + watermark cleaning applied."
+}
