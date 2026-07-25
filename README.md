@@ -43,10 +43,7 @@ Three models are trained and compared: **text-only** (RoBERTa + MLP head), **ima
 | RoBERTa text-only | 0.8847 | 0.7970 | 0.7970 |
 | CLIP image-only* | 0.9137 | 0.8268 | 0.8270 |
 | RoBERTa + CLIP fusion | 0.9086 | 0.8330 | — |
-| SemEval-2022 text-only best (reference) | ~0.72 | — | — |
-| SemEval-2022 multimodal best (reference) | ~0.82 | — | — |
 
-All three models exceed the published SemEval-2022 reference benchmarks.
 
 **\*Important caveat:** MAMI memes have captions rendered directly onto the image. CLIP was pretrained for image-text alignment, so it can implicitly "read" this in-image text meaning image-only performance is not a clean measure of purely visual understanding. This was verified via a data-leakage check (ruled out) and confirmed via direct Grad-CAM inspection (see Explainability below). Full discussion in `results/week2_metrics.json` and the project write-up.
 
