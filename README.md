@@ -40,7 +40,7 @@ Three models are trained and compared: **text-only** (RoBERTa + MLP head), **ima
 
 | Model | AUROC | Macro-F1 | Accuracy |
 |---|---|---|---|
-| RoBERTa text-only | 0.8847 | 0.7970 | 0.7970 |
+| RoBERTa text-only | 0.8896 | 0.8100 | 0.8100 |
 | CLIP image-only* | 0.9137 | 0.8268 | 0.8270 |
 | RoBERTa + CLIP fusion | 0.9086 | 0.8330 | — |
 
